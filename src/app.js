@@ -8,6 +8,9 @@ app.get("/health", (req, res)=>{
 })
 
 const authRoutes = require("./routes/auth.routes");
+const eventRoutes = require("./routes/event.routes");
+
 app.use("/api/auth", authRoutes);
+app.use("/api/events", eventRoutes);
 
 module.exports = app;
